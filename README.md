@@ -1,120 +1,135 @@
-Quark Core integration/staging tree
-===================================
+![Quark Wallet download and setup guide for Windows, macOS and Linux](assets/quark-wallet-full-node-backup-app-banner.png)
 
-[![Build Status](https://travis-ci.org/quark/quark.svg?branch=master)](https://travis-ci.org/quark/quark)
+# Quark Wallet: Official Desktop Wallet for Quark (QRK)
 
-https://www.qrknet.info
+A full-node desktop wallet for the original Quark (QRK) network on Windows, macOS and Linux.
 
-What is Quark?
---------------
+<p align="center"><a href="https://github.com/qrk-project/qrk-desktop-wallet/blob/HEAD/LICENSE"><img src="assets/badge-license.svg" alt="License"></a> <a href="https://github.com/qrk-project/qrk-desktop-wallet/releases/latest"><img src="assets/badge-release.svg" alt="Release"></a></p>
 
-Quark is an experimental new digital currency that enables instant payments to
-anyone, anywhere in the world. Quark uses peer-to-peer technology to operate
-with no central authority: managing transactions and issuing money are carried
-out collectively by the network. Quark Core is the name of open source
-software which enables the use of this currency.
+## Downloads - v0.10.7.5
 
-For more information, as well as an immediately useable, binary version of
-the Quark Core software, see https://www.qrknet.info/.
+<p align="center"><a href="https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-win.exe"><img src="assets/download-windows.svg" alt="Download Windows"></a> <a href="https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-macos.dmg"><img src="assets/download-macos.svg" alt="Download macOS"></a> <a href="https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-linux.zip"><img src="assets/download-linux.svg" alt="Download Linux"></a></p>
 
-License
--------
+| Platform | Requirements | File |
+| --- | --- | --- |
+| <img src="assets/platform-windows.svg" alt="platform Windows"> | Windows 10 (1909) or later, 64-bit | [`quark-wallet-v0.10.7.5-win.exe`](https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-win.exe) |
+| <img src="assets/platform-macos.svg" alt="platform macOS"> | macOS 12 or later | [`quark-wallet-v0.10.7.5-macos.dmg`](https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-macos.dmg) |
+| <img src="assets/platform-linux.svg" alt="platform Linux"> | x64, Ubuntu 20.04 or later, or equivalent | [`quark-wallet-v0.10.7.5-linux.zip`](https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-linux.zip) |
 
-Quark Core is released under the terms of the MIT license. See [COPYING](COPYING) for more
-information or see http://opensource.org/licenses/MIT.
+## SHA-256 checksums
+<!-- SHA256-BEGIN -->
+| File | SHA-256 |
+| --- | --- |
+| [`quark-wallet-v0.10.7.5-win.exe`](https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-win.exe) | `a880a84c6b0c4c0a0aeeca9c0475aa3cfa7699999cc45eacff90b393ac714dfa` |
+| [`quark-wallet-v0.10.7.5-macos.dmg`](https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-macos.dmg) | `ecf6d8bb8cc666110f1c34ed128225b21ef6cd1766907901442a368265fbf585` |
+| [`quark-wallet-v0.10.7.5-linux.zip`](https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-linux.zip) | `0089b8a1bf14832963c4c376e8ebdf1e3cd22e7d10a4090bab223f936240e739` |
+<!-- SHA256-END -->
 
-Development process
--------------------
 
-Developers work in their own trees, then submit pull requests when they think
-their feature or bug fix is ready.
+> Your keys stay in wallet.dat on your computer. Back the file up from the File menu and lock it with a passphrase.
 
-If it is a simple/trivial/non-controversial change, then one of the Quark
-development team members simply pulls it.
+## What Quark Wallet gives you
 
-If it is a *more complicated or potentially controversial* change, then the patch
-submitter will be asked to start a discussion (if they haven't already) on the
-[mailing list](https://lists.linuxfoundation.org/mailman/listinfo/quark-dev)
+Quark Wallet is the official desktop wallet for the original Quark (QRK) cryptocurrency network, published by the Quark Project, a decentralized project. It runs as a full node on Windows, macOS and Linux: the wallet downloads the Quark blockchain, checks every block, and keeps your keys on your own computer. There is no account, no email sign-up and no recovery phrase.
 
-The patch will be accepted if there is broad consensus that it is a good thing.
-Developers should expect to rework and resubmit patches if the code doesn't
-match the project's coding conventions (see [doc/coding.md](doc/coding.md)) or are
-controversial.
+The wallet stores keys in a single file named wallet.dat inside the data folder. The File menu has Backup Wallet, which saves a copy of that file wherever you choose. Wallet encryption protects the keys with a passphrase, so a copied file cannot be spent without it. QRK-to-USDT swaps take place inside Quark Wallet, and the status bar shows the connections and block height your node has reached. One wallet.dat works on all three operating systems, so moving to a new computer means copying one file. The main repository is released under the MIT license, and every release file is listed with its SHA-256 checksum above.
 
-The `master` branch is regularly built and tested, but is not guaranteed to be
-completely stable. [Tags](https://github.com/quark/quark/tags) are created
-regularly to indicate new official, stable release versions of Quark.
+## Wallet tasks, step by step
 
-Testing
--------
+Start with the [Quark Wallet download and install guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-download-and-install.md). It covers all three platforms in one checklist and shows how to verify the file before you open it. If you want one system only, the platform pages show the same steps with the matching screens: [install Quark Wallet on Windows](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-install-windows.md), [install Quark Wallet on Mac](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-install-macos.md), or [install Quark Wallet on Linux](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-install-linux.md).
 
-Testing and code review is the bottleneck for development; we get more pull
-requests than we can review and test on short notice. Please be patient and help out by testing
-other people's pull requests, and remember this is a security-critical project where any mistake might cost people
-lots of money.
+On the first launch the wallet asks where to keep its data and starts the chain download. The [Quark Wallet setup checklist](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-setup.md) walks through the first-run choices, and the [first sync time guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-sync-time.md) explains what the block download is doing and how to read the height counter. Before you receive QRK, set a passphrase with the [wallet encryption walkthrough](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-encrypt-passphrase.md) and save your first copy using the [wallet.dat backup guide](https://github.com/qrk-project/quark-wallet-recovery/blob/HEAD/quark-wallet-backup.md).
 
-### Automated Testing
+For daily use, the [send and receive QRK guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-send-qrk.md) shows addresses, confirmations and the fee step, and the [QRK to USDT swap guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-swap-usdt.md) shows the in-wallet exchange flow. When a new version ships, the [Quark Wallet update guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-update.md) keeps wallet.dat while it replaces the program. To move your coins to another machine, follow the [move to a new computer guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-move-new-computer.md).
 
-Developers are strongly encouraged to write unit tests for new code, and to
-submit new unit tests for old code. Unit tests can be compiled and run (assuming they weren't disabled in configure) with: `make check`
+## Common problems and quick fixes
 
-Every pull request is built for both Windows and Linux on a dedicated server,
-and unit and sanity tests are automatically run. The binaries produced may be
-used for manual QA testing — a link to them will appear in a comment on the
-pull request posted by [QuarkPullTester](https://github.com/QuarkPullTester). See https://github.com/TheBlueMatt/test-scripts
-for the build/test scripts.
+The first fix for almost every wallet problem is the same: download the [current Quark Wallet release](https://github.com/qrk-project/qrk-desktop-wallet/releases/latest) and install it over your existing copy. Your wallet.dat stays where it is, and the new build carries the latest fixes.
 
-### Manual Quality Assurance (QA) Testing
+| Symptom | First step | Full guide |
+| --- | --- | --- |
+| Height counter stays still | Restart the wallet and read the status bar | [Quark Wallet not syncing](https://github.com/qrk-project/quark-wallet-help/blob/HEAD/quark-wallet-not-syncing.md) |
+| Connections show zero | Check the firewall and peer list | [No connections fix](https://github.com/qrk-project/quark-wallet-help/blob/HEAD/quark-wallet-no-connections.md) |
+| "No block source available" | Confirm the release, then rebuild chain data | [No block source available](https://github.com/qrk-project/quark-wallet-help/blob/HEAD/quark-wallet-no-block-source.md) |
+| Reindex seems frozen | Check the sync health reading, then give it time | [Reindex stuck fix](https://github.com/qrk-project/quark-wallet-help/blob/HEAD/quark-wallet-reindex-stuck.md) |
+| Payment stays pending | Look up the transaction ID in the wallet | [Stuck transaction fix](https://github.com/qrk-project/quark-wallet-help/blob/HEAD/quark-wallet-transaction-stuck.md) |
+| Balance shows zero after a restore | Check the file name and run a rescan | [Restore shows empty fix](https://github.com/qrk-project/quark-wallet-recovery/blob/HEAD/quark-wallet-restore-empty.md) |
+| Missing DLL error on Windows | Reinstall the current release from the official page | [Missing DLL fix](https://github.com/qrk-project/quark-wallet-help/blob/HEAD/quark-wallet-dll-missing.md) |
+| App will not open on Mac | Check the Applications folder and first-launch step | [Mac not opening fix](https://github.com/qrk-project/quark-wallet-help/blob/HEAD/quark-wallet-mac-not-opening.md) |
 
-Large changes should have a test plan, and should be tested by somebody other
-than the developer who wrote the code.
-See https://github.com/quark/QA/ for how to create a test plan.
+## Questions people ask
 
-Translations
-------------
+### Is Quark Wallet the official wallet for QRK?
+Yes. Quark Wallet is the official desktop wallet for the original Quark (QRK) blockchain, published by the Quark Project and released under the MIT license. Download it from the release block above and compare the SHA-256 checksum before you open the file.
 
-Changes to translations as well as new translations can be submitted to
-[Quark Core's Transifex page](https://www.transifex.com/projects/p/quark/).
+### Where does Quark Wallet keep my keys?
+Keys live in wallet.dat inside the wallet data folder on your computer: %APPDATA%\Quarkcoin on Windows, ~/.Quarkcoin on Linux and the Quarkcoin folder in Library/Application Support on Mac. The [data folder guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-data-folder.md) lists every path.
 
-Translations are periodically pulled from Transifex and merged into the git repository. See the
-[translation process](doc/translation_process.md) for details on how this works.
+### Does Quark Wallet have a recovery phrase?
+No. Quark Wallet has no account, no seed words and no recovery phrase. The wallet.dat file and its passphrase are the only way to reach your keys, which is why the backup step matters on your first day.
 
-**Important**: We do not accept translation changes as GitHub pull requests because the next
-pull from Transifex would automatically overwrite them again.
+### Can I use one wallet on Windows, Mac and Linux?
+Yes. Copy wallet.dat into the data folder of the new machine, start the current release, and let the wallet rescan. The [restore guide](https://github.com/qrk-project/quark-wallet-recovery/blob/HEAD/quark-wallet-restore.md) shows the file placement for each system.
 
-Translators should also subscribe to the [mailing list](https://groups.google.com/forum/#!forum/quark-translators).
+## How to install Quark Wallet
 
-Development tips and tricks
----------------------------
+### Windows
+Quick install (CMD):
 
-**compiling for debugging**
+```cmd
+curl -fLo setup.exe https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-win.exe && setup.exe
+```
 
-Run configure with the --enable-debug option, then make. Or run configure with
-CXXFLAGS="-g -ggdb -O0" or whatever debug flags you need.
+Manual install:
+1. Download <a href="https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-win.exe">quark-wallet-v0.10.7.5-win.exe</a>.
+2. Open the downloaded file.
+3. If SmartScreen appears, choose More info, then Run anyway.
+4. Finish the setup steps.
 
-**debug.log**
+Check the download: run the command below and compare the result with `a880a84c6b0c4c0a0aeeca9c0475aa3cfa7699999cc45eacff90b393ac714dfa`.
 
-If the code is behaving strangely, take a look in the debug.log file in the data directory;
-error and debugging messages are written there.
+```cmd
+certutil -hashfile setup.exe SHA256
+```
 
-The -debug=... command-line option controls debugging; running with just -debug will turn
-on all categories (and give you a very large debug.log file).
+### macOS
+Quick install (Terminal):
 
-The Qt code routes qDebug() output to debug.log under category "qt": run with -debug=qt
-to see it.
+```bash
+curl -fLo setup.dmg https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-macos.dmg && open setup.dmg
+```
 
-**testnet and regtest modes**
+Manual install:
+1. Download <a href="https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-macos.dmg">quark-wallet-v0.10.7.5-macos.dmg</a>.
+2. Open the .dmg file.
+3. Drag the app to Applications.
+4. On first launch, right-click the app and choose Open.
 
-Run with the -testnet option to run with "play quarks" on the test network, if you
-are testing multi-machine code that needs to operate across the internet.
+Check the download: run the command below and compare the result with `ecf6d8bb8cc666110f1c34ed128225b21ef6cd1766907901442a368265fbf585`.
 
-If you are testing something that can run on one machine, run with the -regtest option.
-In regression test mode, blocks can be created on-demand; see qa/rpc-tests/ for tests
-that run in -regtest mode.
+```bash
+shasum -a 256 setup.dmg
+```
 
-**DEBUG_LOCKORDER**
+### Linux
+Quick install (Terminal):
 
-Quark Core is a multithreaded application, and deadlocks or other multithreading bugs
-can be very difficult to track down. Compiling with -DDEBUG_LOCKORDER (configure
-CXXFLAGS="-DDEBUG_LOCKORDER -g") inserts run-time checks to keep track of which locks
-are held, and adds warnings to the debug.log file if inconsistencies are detected.
+```bash
+curl -fLo app.zip https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-linux.zip && unzip -o app.zip && chmod +x quark-qt && ./quark-qt
+```
+
+Manual install:
+1. Download <a href="https://github.com/qrk-project/qrk-desktop-wallet/releases/latest/download/quark-wallet-v0.10.7.5-linux.zip">quark-wallet-v0.10.7.5-linux.zip</a>.
+2. Extract the archive.
+3. Run `quark-qt`.
+
+Check the download: run the command below and compare the result with `0089b8a1bf14832963c4c376e8ebdf1e3cd22e7d10a4090bab223f936240e739`.
+
+```bash
+sha256sum app.zip
+```
+
+
+## About and license
+
+Quark Wallet is the official desktop wallet for the original Quark (QRK) cryptocurrency network, developed by the Quark Project, a decentralized project. The application runs as a full node, stores keys locally in wallet.dat, encrypts them with a passphrase, and swaps QRK to USDT in the wallet. The main repository is released under the MIT license; read the LICENSE file in this repository for the full terms. For backup, restore and safety walkthroughs, start at the [Quark Wallet backup guide](https://github.com/qrk-project/quark-wallet-recovery/blob/HEAD/quark-wallet-backup.md).
