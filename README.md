@@ -34,7 +34,7 @@ Quark Wallet is the official desktop wallet for the original Quark (QRK) cryptoc
 
 The wallet stores keys in a single file named wallet.dat inside the data folder. The File menu has Backup Wallet, which saves a copy of that file wherever you choose. Wallet encryption protects the keys with a passphrase, so a copied file cannot be spent without it. QRK-to-USDT swaps take place inside Quark Wallet, and the status bar shows the connections and block height your node has reached. One wallet.dat works on all three operating systems, so moving to a new computer means copying one file. The main repository is released under the MIT license, and every release file is listed with its SHA-256 checksum above.
 
-## Wallet tasks, step by step
+## Wallet tasks, step by step.
 
 Start with the [Quark Wallet download and install guide](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-download-and-install.md). It covers all three platforms in one checklist and shows how to verify the file before you open it. If you want one system only, the platform pages show the same steps with the matching screens: [install Quark Wallet on Windows](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-install-windows.md), [install Quark Wallet on Mac](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-install-macos.md), or [install Quark Wallet on Linux](https://github.com/qrk-project/quark-wallet-guides/blob/HEAD/quark-wallet-install-linux.md).
 
